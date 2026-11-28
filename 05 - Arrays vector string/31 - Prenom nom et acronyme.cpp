@@ -11,7 +11,11 @@ int main() {
     cin >> prenom >> nom;
 
     string acronym;
-    acronym = to_string(prenom.front()) + to_string(nom.front()) + to_string(nom.back());
+    acronym = {
+        static_cast<char>(toupper(prenom.front())),
+        static_cast<char>(toupper(nom.front())),
+        static_cast<char>(toupper(nom.back()))
+    };
 
     cout << "Votre prenom est    : " << prenom << endl;
     cout << "Votre nom est       : " << nom << endl;
