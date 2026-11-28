@@ -18,20 +18,20 @@ L’utilisateur saisi dans l’ordre les informations suivantes lorsque le progr
 
 | Instruction 	                                          |  Buffer           | Commentaire                              |
 |--------------------------------------------------------|-------------------|------------------------------------------|
-| `cout << "entrer des valeurs : ";`                     |                   |                                          |
-| `cin.ignore(numeric_limits<streamsize>::max(), '\n');` |                   |                                          |
-| `cout << endl;`                                        |                   |                                          |
-| `cin  >> a;`                                           |                   |                                          |
-| `cin  >> b;`                                           |                   |                                          |
-| `cin.ignore(numeric_limits<streamsize>::max(), '\n');` |                   |                                          |
-| `cin  >> x;`                                           |                   |                                          |
-| `cin  >> y;`                                           |                   |                                          |
-| `cout << "voulez-vous sauver [o/n] : ";`               |                   |                                          |
-| `cin  >> c;`                                           |                   |                                          |
-| `cout << "sauver : " << c << endl;`                    |                   |                                          |
-| `cin  >> a;`                                           |                   |                                          |
-| `cin  >> b;`                                           |                   |                                          |
-| `cin  >> x;`                                           |                   |                                          |
+| `cout << "entrer des valeurs : ";`                     |   rien                |                                          |
+| `cin.ignore(numeric_limits<streamsize>::max(), '\n');` |    rien               |                                          |
+| `cout << endl;`                                        |        rien           |                                          |
+| `cin  >> a;`                                           |       _1_94_3.94_123↩︎           |                                          |
+| `cin  >> b;`                                           |       _94_3.94_123↩︎            |                                          |
+| `cin.ignore(numeric_limits<streamsize>::max(), '\n');` |          rien         |                                          |
+| `cin  >> x;`                                           |       _3.45n↩︎            |                                          |
+| `cin  >> y;`                                           |           n↩︎        |                                          |
+| `cout << "voulez-vous sauver [o/n] : ";`               |          n↩︎         |                                          |
+| `cin  >> c;`                                           |          ︎↩︎         |                                          |
+| `cout << "sauver : " << c << endl;`                    |         ↩︎          |                                          |
+| `cin  >> a;`                                           |         a1↩︎          |                                          |
+| `cin  >> b;`                                           |         a1↩︎         |                                          |
+| `cin  >> x;`                                           |         a1↩︎        |                                          |
 
 **Documentation :** [cin.ignore](https://cplusplus.com/reference/istream/istream/ignore)
 
