@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="08.32 - Messages" type="CMakeRunConfiguration" factoryName="Application" folderName="08 - Enum struct classes surcharge" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="PRG1_Recueil_Exercices_msch" TARGET_NAME="ex08_32" CONFIG_NAME="Debug" RUN_TARGET_PROJECT_NAME="PRG1_Recueil_Exercices_msch" RUN_TARGET_NAME="ex08_32" WORKING_DIR="$PROJECT_DIR$/08 - Enum struct classes surcharge/32 - Messages">
+    <method v="2">
+      <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+    </method>
+  </configuration>
+</component>
