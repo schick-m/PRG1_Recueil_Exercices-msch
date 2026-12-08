@@ -1,7 +1,8 @@
 cmake_minimum_required(VERSION 4.3)
 project(PRG1_Recueil_Exercices_msch)
 
-set(CMAKE_CXX_STANDARD 14)
+set(CMAKE_CXX_STANDARD 26)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 if(FALSE)
 add_executable(PRG1_Recueil_Exercices_msch
@@ -153,6 +154,7 @@ add_executable(supprimer_element_vector EXCLUDE_FROM_ALL
 # 07 - Flux et fichiers
 add_executable(ex07_01 EXCLUDE_FROM_ALL
         "07 - Flux et fichiers/01 - ecriture dans un fichier.cpp")
+target_compile_features(ex07_01 PRIVATE cxx_std_17)
 
 add_executable(ex07_02 EXCLUDE_FROM_ALL
         "07 - Flux et fichiers/02 - lecture et ajout dans un fichier.cpp")
